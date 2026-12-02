@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 135,
+    "width": 810,
+    "height": 1081,
+    "isRotated": false,
+    "originalWidth": 1081,
+    "originalHeight": 1081
+  },
+  "imagePath": "image-targets/img-orca2_luminance.png",
+  "metadata": null,
+  "name": "img-orca2",
+  "resources": {
+    "originalImage": "img-orca2_original.png",
+    "croppedImage": "img-orca2_cropped.png",
+    "thumbnailImage": "img-orca2_thumbnail.png",
+    "luminanceImage": "img-orca2_luminance.png"
+  },
+  "created": 1796178408828,
+  "updated": 1796178408828
+}
